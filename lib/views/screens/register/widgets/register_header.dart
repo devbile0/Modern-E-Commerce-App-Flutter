@@ -1,6 +1,8 @@
+import 'package:e_commerce_app/views/widgets/others/logo.dart';
 import 'package:flutter/material.dart';
 import 'package:e_commerce_app/configs/size_config.dart';
 import 'package:e_commerce_app/constants/style_constant.dart';
+
 
 class RegisterHeader extends StatelessWidget {
   @override
@@ -8,6 +10,7 @@ class RegisterHeader extends StatelessWidget {
     return Column(
       children: [
         SizedBox(height: SizeConfig.screenHeight * 0.04),
+        Logo(),
         Text(
           "Register Now",
           style: headingStyle(),
